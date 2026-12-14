@@ -7,13 +7,13 @@
 </h1>
 
 <!--Contact-->
-<!-- [![Static Badge](https://img.shields.io/badge/Email-42F770?style=for-the-badge&logoColor=white)](mailto:humphreydion@yahoo.com?subject=Hello!) -->
+<!-- [![Static Badge](https://img.shields.io/badge/Email-42F770?style=for-the-badge&logoColor=white)](mailto:?subject=Hello!) -->
 
 <!--About Me-->
 <!-- # 👋 Hi there :
 <p>My name is Dion.</p>
 <p>🌱 I’m currently learning Powershell Script and C# </p> -->
-<!-- 📫 How to reach me: [![Static Badge](https://img.shields.io/badge/Email-42F770?style=for-the-badge&logoColor=white)](mailto:humphreydion@yahoo.com?subject=Hello!) -->
+<!-- 📫 How to reach me: [![Static Badge](https://img.shields.io/badge/Email-42F770?style=for-the-badge&logoColor=white)](mailto:?subject=Hello!) -->
 
 
 <!--Tech Stack-->
