@@ -7,7 +7,7 @@
 </h1>
 
 <!--Contact-->
-[![Static Badge](https://img.shields.io/badge/Email-42F770?style=for-the-badge&logoColor=white)](mailto:humphreydion@yahoo.com?subject=Hello!)
+<!-- [![Static Badge](https://img.shields.io/badge/Email-42F770?style=for-the-badge&logoColor=white)](mailto:humphreydion@yahoo.com?subject=Hello!) -->
 
 <!--About Me-->
 <!-- # 👋 Hi there :
